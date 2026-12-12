@@ -39,6 +39,13 @@ Configuration requise : Mac ou Linux, Python 3.10 ou plus récent, environ 1 Go 
 - **10 effets** : mot derrière la tête, titre animé, légende espacée, cadre caméra REC, notification, pastille « on commence », post-it, tampon, barre de progression, écran de fin « Commente MOT ».
 - **Skills** : `creer-reel`, `controle-qualite`, `legendes` (avec une note sur 100), `accroches` (100 modèles).
 
+### Les 10 effets gratuits
+
+| <img src="exemples/effets/texte_derriere.gif" width="150"><br>Mot derrière la tête | <img src="exemples/effets/titre_anime.gif" width="150"><br>Titre animé | <img src="exemples/effets/legende.gif" width="150"><br>Légende espacée | <img src="exemples/effets/viseur.gif" width="150"><br>Cadre caméra REC | <img src="exemples/effets/notification.gif" width="150"><br>Notification |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="exemples/effets/pastille.gif" width="150"><br>Pastille « on commence » | <img src="exemples/effets/post_it.gif" width="150"><br>Post-it | <img src="exemples/effets/tampon.gif" width="150"><br>Tampon | <img src="exemples/effets/progression.gif" width="150"><br>Barre de progression | <img src="exemples/effets/grille_fin.gif" width="150"><br>Fin « Commente MOT » |
+
+
 ## ReelKit complet
 
 | | Lite (gratuit) | **ReelKit complet** |
@@ -53,6 +60,13 @@ Configuration requise : Mac ou Linux, Python 3.10 ou plus récent, environ 1 Go 
 | Nouveaux effets chaque mois | — | ✓ |
 
 Parmi les effets du ReelKit complet : studio projecteur, pop art avec ton visage, wax, téléphone en verre avec appel, fenêtres d'app qui se remplissent, carte de profil et facture tamponnée, dézoom avec traits de vitesse, lettres qui volent, logiciel de montage derrière toi, page « motion » en relief…
+
+### Un aperçu de ReelKit complet
+
+| <img src="exemples/complet/effet_studio.gif" width="150"><br>Studio projecteur | <img src="exemples/complet/effet_pop_art.gif" width="150"><br>Pop art avec ton visage | <img src="exemples/complet/effet_appel.gif" width="150"><br>Téléphone en verre |
+|:---:|:---:|:---:|
+| <img src="exemples/complet/effet_montage_rapide.gif" width="150"><br>Montage rapide | <img src="exemples/complet/effet_logiciel.gif" width="150"><br>Logiciel de montage | <img src="exemples/complet/anim_neon.gif" width="150"><br>Animation sans visage |
+
 
 👉 **Pour obtenir ReelKit complet : écris-moi sur Instagram : [Lady_Prompt · @lady_prompt_ia](https://ig.me/m/lady_prompt_ia)** (message « REELKIT »).
 
