@@ -54,7 +54,7 @@ Configuration requise : Mac ou Linux, Python 3.10 ou plus récent, environ 1 Go 
 
 Parmi les effets du ReelKit complet : studio projecteur, pop art avec ton visage, wax, téléphone en verre avec appel, fenêtres d'app qui se remplissent, carte de profil et facture tamponnée, dézoom avec traits de vitesse, lettres qui volent, logiciel de montage derrière toi, page « motion » en relief…
 
-👉 **Pour obtenir ReelKit complet : écris-moi sur Instagram [INSTAGRAM](https://instagram.com/INSTAGRAM)** (message « REELKIT »).
+👉 **Pour obtenir ReelKit complet : écris-moi sur Instagram : [Lady_Prompt · @lady_prompt_ia](https://ig.me/m/lady_prompt_ia)** (message « REELKIT »).
 
 ## Licence
 
