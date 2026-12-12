@@ -1,0 +1,8 @@
+{
+  "name": "reelkit-lite",
+  "version": "1.0.0",
+  "description": "ReelKit Lite : monte tes reels verticaux en français et en anglais avec Claude (coupe des blancs, sous-titres animés, 10 effets, 2 thèmes, contrôle qualité). Version gratuite de ReelKit.",
+  "author": {"name": "Frida Esala"},
+  "license": "Gratuit — voir LICENSE",
+  "keywords": ["reels", "tiktok", "shorts", "sous-titres", "montage", "video"]
+}
